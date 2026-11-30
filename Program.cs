@@ -69,14 +69,11 @@ string mensajeModificado = mensaje + ".";
 // Generar hash del mensaje original
 byte[] hashOriginal = SHA256.HashData(
     Encoding.UTF8.GetBytes(mensaje));
-
 // Generar hash del mensaje modificado
 byte[] hashModificado = SHA256.HashData(
     Encoding.UTF8.GetBytes(mensajeModificado));
-
 // Comparar ambos hashes
 bool iguales = hashOriginal.SequenceEqual(hashModificado);
-
 Console.WriteLine();
 Console.WriteLine("=== FUNCION HASH SHA-256 ===");
 Console.WriteLine($"Mensaje original: {mensaje}");
